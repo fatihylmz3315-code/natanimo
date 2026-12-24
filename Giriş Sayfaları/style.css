@@ -94,7 +94,7 @@ main { max-width:1180px; margin:0 auto; padding:0 1.4rem 3rem; }
     box-shadow: 0 16px 42px rgba(0,0,0,0.16); transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 .card, .link-card, .content-card { padding:1.25rem; }
-.card:hover, .link-card:hover, .image-card:hover, .anime-card:hover, .content-card:hover {
+a.card:hover, a.link-card:hover, a.image-card:hover, a.anime-card:hover, a.content-card:hover {
     transform: translateY(-2px); border-color: rgba(141,109,255,0.28); box-shadow: 0 20px 52px rgba(0,0,0,0.22);
 }
 .card h3, .link-card h3, .image-card h3, .anime-card h3, .content-card h3 { margin:0 0 0.6rem; font-size:clamp(1.05rem, 2vw, 1.3rem); }
@@ -126,7 +126,7 @@ footer div { margin-bottom:0.3rem; }
     transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.anime-list .anime-card:hover {
+.anime-list a.anime-card:hover {
     transform: translateY(-1px);
     border-color: rgba(141, 109, 255, 0.25);
     box-shadow: 0 18px 46px rgba(0, 0, 0, 0.2);
@@ -338,8 +338,8 @@ body.redline .anime-card {
     transition: transform 0.3s ease;
 }
 
-body.redline .card:hover,
-body.redline .anime-card:hover {
+body.redline a.card:hover,
+body.redline a.anime-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 0 30px #ffd700;
     
@@ -486,8 +486,8 @@ body.goldenboy .anime-card {
     transition: transform 0.3s ease;
 }
 
-body.goldenboy .card:hover,
-body.goldenboy .anime-card:hover {
+body.goldenboy a.card:hover,
+body.goldenboy a.anime-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 0 30px #e0a800;
 }

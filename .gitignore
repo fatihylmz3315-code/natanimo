@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .git/
+natanimo.db
+natanimo.db-shm
+natanimo.db-wal

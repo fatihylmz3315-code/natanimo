@@ -275,7 +275,7 @@ main,
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
-.app-card:hover {
+a.app-card:hover {
   transform: translateY(-6px);
   border-color: rgba(211, 190, 133, 0.42);
 }

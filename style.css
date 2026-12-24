@@ -185,10 +185,10 @@ main {
     padding: 1.4rem;
 }
 
-.card:hover, /*kartların havaya kalkma efekti*/
-.link-card:hover,
-.image-card:hover,
-.anime-card:hover {
+a.card:hover, /*kartların havaya kalkma efekti*/
+a.link-card:hover,
+a.image-card:hover,
+a.anime-card:hover {
     transform: translateY(-1px);
     border-color: rgba(141, 109, 255, 0.25);
     box-shadow: 0 18px 46px rgba(0, 0, 0, 0.2);
@@ -271,7 +271,7 @@ main {
     transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.anime-list .anime-card:hover {
+.anime-list a.anime-card:hover {
     transform: translateY(-1px);
     border-color: rgba(141, 109, 255, 0.25);
     box-shadow: 0 18px 46px rgba(0, 0, 0, 0.2);
@@ -483,8 +483,8 @@ body.redline .anime-card {
     transition: transform 0.3s ease;
 }
 
-body.redline .card:hover,
-body.redline .anime-card:hover {
+body.redline a.card:hover,
+body.redline a.anime-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 0 30px #ffd700;
     
@@ -631,8 +631,8 @@ body.goldenboy .anime-card {
     transition: transform 0.3s ease;
 }
 
-body.goldenboy .card:hover,
-body.goldenboy .anime-card:hover {
+body.goldenboy a.card:hover,
+body.goldenboy a.anime-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 0 30px #e0a800;
 }

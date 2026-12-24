@@ -7,8 +7,9 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="../modern.css">
     <link rel="stylesheet" href="../site-enhancements.css">
+    <link rel="stylesheet" href="../mobile.css">
 </head>
-<body>
+<body class="anime-list-page">
     <header>
         <div class="page-top">
             <div>
@@ -19,7 +20,7 @@
             <nav>
                 <ul>
                     <li><a href="index.html">Ana Sayfa</a></li>
-                    <li><a href="index.1.html">Yönlendirme</a></li>
+                    <li><a href="../Storeka/index.html">Storeka</a></li>
                 </ul>
             </nav>
         </div>
@@ -275,8 +276,6 @@
             items.forEach(title => grid.appendChild(createCard(title)));
         }
 
-        renderList(animeTitles);
-
         function getFilteredTitles() {
             const query = document.getElementById('search').value.trim().toLocaleLowerCase('tr');
             const sort = document.getElementById('sort-anime').value;
@@ -286,9 +285,15 @@
             return items;
         }
 
+        const initialSearch = new URLSearchParams(location.search).get('search');
+        if (initialSearch) document.getElementById('search').value = initialSearch;
+        renderList(getFilteredTitles());
+
         document.getElementById('search').addEventListener('input', () => renderList(getFilteredTitles()));
         document.getElementById('sort-anime').addEventListener('change', () => renderList(getFilteredTitles()));
     </script>
+<script src="../natanimo-catalog.js"></script>
+<script src="../natanimo-library.js"></script>
 <script src="../site-enhancements.js"></script>
 </body>
 </html>

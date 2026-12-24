@@ -3,12 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#090817">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
     <title>NatAnimo</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="../modern.css">
     <link rel="stylesheet" href="../site-enhancements.css">
+    <link rel="stylesheet" href="../mobile.css">
 </head>
-<body>
+<body class="home-page">
     <header>
         <div class="page-top">
             <div>
@@ -16,89 +20,125 @@
                 <h1><em>NatAnimo</em></h1>
                 <p class="hero-note">Sevdiğin seriler hakkında anlatımlar, karakter dosyaları ve kısa notlar.</p>
             </div>
-            <nav>
-                <ul>
-                    <li><a href="index.1.html">Yönlendirme</a></li>
-                    <li><a href="anime_list.html">Anime Listesi</a></li>
-                </ul>
-            </nav>
         </div>
     </header>
 
     <main>
-        <section class="intro-cards">
-            <div class="card">
-                <h3>NatAnimo nedir?</h3>
-                 <p>Bir serinin hikâyesini bitirince karakterlerini ya da arka planını da merak ediyorsan, burada onlara dair yazılar bulabilirsin. İçerikleri kısa ve düzenli tutmaya çalışıyoruz; böylece ilgini çeken konuya kolayca geçebilirsin.
-                </p>
+        <section class="home-intro card" aria-label="NatAnimo hakkında">
+            <p>NatAnimo’da sevdiğin animelerin hikâyelerini keşfet; serileri incele, anlatımları oku ve merak ettiğin dünyalara yakından bak.</p>
+            <img src="../Resimler/logo.1.png" alt="NatAnimo arması">
+        </section>
+
+        <section class="home-news" aria-labelledby="home-news-title">
+            <div class="section-head">
+                <h2 id="home-news-title">Haber vitrini</h2>
+                <p>Anime dünyasından ve NatAnimo’dan yenilikler</p>
             </div>
-            <div class="card">
-                <h3>Neden NatAnimo?</h3>
-                 <p>Anime listeleri, bölüm anlatımları ve karakter biyografileri aynı yerde. Aradığın seriye göz at, sonra merak ettiğin ayrıntılara geç.</p>
+            <div class="home-news-grid">
+                <section class="news-panel card" aria-labelledby="anime-news-title">
+                    <h3 id="anime-news-title">Anime dünyasından</h3>
+                    <div class="news-scroll" tabindex="0" aria-label="Anime dünyası haberleri">
+                        <article class="news-item">
+                            <h4>Yeni sezonları keşfet</h4>
+                            <p>Takip ettiğin serilerin yeni sezonlarını ve yayın takvimlerini kaçırmamak için anime gündemini izle.</p>
+                        </article>
+                        <article class="news-item">
+                            <h4>Manga uyarlamalarına göz at</h4>
+                            <p>Sevilen hikâyelerin anime uyarlamaları, yeni dünyalar keşfetmek için güzel bir başlangıç olabilir.</p>
+                        </article>
+                    </div>
+                </section>
+                <section class="news-panel card" aria-labelledby="site-news-title">
+                    <h3 id="site-news-title">NatAnimo’dan haberler</h3>
+                    <div class="news-scroll" tabindex="0" aria-label="NatAnimo haberleri">
+                        <article class="news-item">
+                            <h4>Naruto arşivi genişledi</h4>
+                            <p>Ana anlatımın altında yeni karakter biyografileri ve görsel galeriler hazır.</p>
+                        </article>
+                        <article class="news-item">
+                            <h4>One Piece karakterleri ekli</h4>
+                            <p>Luffy, Zoro, Nami, Sanji ve Usopp artık ayrı biyografi sayfalarına bağlandı.</p>
+                        </article>
+                        <article class="news-item">
+                            <h4>Anime listesi geliştirildi</h4>
+                            <p>Tür ve durum filtreleri, sıralama, rastgele seçim ve karşılaştırma özellikleri eklendi.</p>
+                        </article>
+                        <article class="news-item">
+                            <h4>Kişisel kütüphane</h4>
+                            <p>İzleme durumu, puan ve notlar artık anime kartlarında kullanılabiliyor.</p>
+                        </article>
+                        <article class="news-item">
+                            <h4>Yeni ek sayfalar</h4>
+                            <p>Anime sözlüğü, gizlilik bilgileri ve daha anlaşılır 404 sayfası kullanıma açıldı.</p>
+                        </article>
+                    </div>
+                </section>
             </div>
-
         </section>
 
-        <section class="quick-links">
-            <a class="link-card" href="anime_list.html">
-                <h3>Anime Listesi</h3>
-                <p>Serileri tek listede gör, ilgini çekeni arama ya da sıralama seçenekleriyle bul.</p>
-            </a>
-            <a class="link-card" href="../Anlatımlar/one_piece_anlatım.html">
-                <h3>One Piece Anlatımı</h3>
-                <p>Luffy ve tayfasının denizlerdeki yolculuğuna, dostluklarına ve hedeflerine göz at.</p>
-            </a>
-            <a class="link-card" href="../Biyografiler/sasuke_biyografi.html">
-                <h3>Sasuke Biyografisi</h3>
-                <p>Sasuke'nin seçimlerini, Uchiha ailesiyle bağını ve değişen hedeflerini tanı.</p>
-            </a>
-        </section>
-
-        <section class="content-grid">
-            <a class="content-card" href="../Anlatımlar/attack_on_titan_anlatım.html">
-                <span class="badge">Yeni anlatım</span>
-                <h3>Attack on Titan</h3>
-                <p>Duvarların ardındaki yaşamı ve insanlığın özgürlük arayışını anlatan seriye göz at.</p>
-            </a>
-            <a class="content-card" href="../Biyografiler/itachi_biyografi.html">
-                <span class="badge">Karakter biyografisi</span>
-                <h3>Itachi Uchiha</h3>
-                <p>Itachi'nin kararlarını ve ardında bıraktığı izleri daha yakından tanı.</p>
-            </a>
-            <a class="content-card" href="../Anlatımlar/akame_ga_kill.html">
-                <span class="badge">Öne çıkan anlatım</span>
-                <h3>Akame ga Kill</h3>
-                <p>Night Raid'in mücadelesi ve karakterlerin zor seçimleri üzerine bir anlatım.</p>
-            </a>
-        </section>
-
-        <section class="image-gallery">
-            <a class="image-card" href="../Anlatımlar/naruto_anlatım.html">
+        <section class="image-gallery anime-showcase" aria-label="Anime seçkisi">
+            <a class="image-card theme-naruto" href="../Anlatımlar/naruto_anlatım.html">
                 <img src="../Resimler/Naruto.jpg" alt="Naruto">
                 <h3>Naruto</h3>
+                <p>Azim, dostluk ve peşini bırakmayan bir hayal.</p>
             </a>
-            <div class="image-card">
+            <a class="image-card theme-one-piece" href="../Anlatımlar/one_piece_anlatım.html">
                 <img src="../Resimler/onepiece.jpg" alt="One Piece">
                 <h3>One Piece</h3>
-            </div>
-            <div class="image-card">
+                <p>Büyük denizlerde özgürlüğün peşinde bir mürettebat.</p>
+            </a>
+            <a class="image-card theme-titan" href="../Anlatımlar/attack_on_titan_anlatım.html">
                 <img src="../Resimler/aott.jpg" alt="Attack on Titan">
                 <h3>Attack on Titan</h3>
-            </div>
-            <div class="image-card">
+                <p>Duvarların ardında insanlığın gizli sınavı.</p>
+            </a>
+            <a class="image-card theme-mha" href="../Anlatımlar/my_hero_academia.html">
                 <img src="../Resimler/myheroacedemia.jpg" alt="My Hero Academia">
                 <h3>My Hero Academia</h3>
-            </div>
-            <div class="image-card">
+                <p>Güçten önce kahraman olmanın ne anlama geldiği.</p>
+            </a>
+            <a class="image-card theme-demon" href="../Anlatımlar/demon_slayer.html">
                 <img src="../Resimler/demonslayerr.jpg" alt="Demon Slayer">
                 <h3>Demon Slayer</h3>
-            </div>
-            <div class="image-card">
+                <p>Kardeşini kurtarmak için ışığı arayan bir yolculuk.</p>
+            </a>
+            <a class="image-card theme-tokyo" href="../Anlatımlar/tokyo_ghoul.html">
                 <img src="../Resimler/Tokyo Ghoul.jpg" alt="Tokyo Ghoul">
                 <h3>Tokyo Ghoul</h3>
-            </div>
+                <p>İnsan ve ghoul sınırında kim olduğunu bulmak.</p>
+            </a>
+            <a class="image-card theme-akame" href="../Anlatımlar/akame_ga_kill.html">
+                <img src="../Resimler/akamegakill.jpg" alt="Akame ga Kill">
+                <h3>Akame ga Kill</h3>
+                <p>Yolsuz bir imparatorlukta adaletin bedeli.</p>
+            </a>
+            <a class="image-card theme-golden" href="../Anlatımlar/goldenboyy.html">
+                <img src="../Resimler/goldenboy.jpg" alt="Golden Boy">
+                <h3>Golden Boy</h3>
+                <p>Her işte dünyayı ve kendini yeniden keşfetmek.</p>
+            </a>
+            <a class="image-card theme-redline" href="../Anlatımlar/Redline.html">
+                <img src="../Resimler/redline.jpg" alt="Redline">
+                <h3>Redline</h3>
+                <p>Yasaklı pistte hızın ve cesaretin sınavı.</p>
+            </a>
         </section>
     </main>
+
+    <nav class="floating-taskbar" data-natanimo-tools aria-label="Site araçları">
+        <ul>
+            <li>
+                <a class="taskbar-icon-link" href="anime_list.html" aria-label="Anime Listesi">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4H6a2 2 0 0 0-2 2v12"/><rect x="8" y="6" width="12" height="15" rx="2"/><path d="M11 10h6m-6 4h6m-6 4h4"/></svg>
+                </a>
+            </li>
+            <li>
+                <a class="taskbar-icon-link" href="../Storeka/index.html" aria-label="Storeka">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+                </a>
+            </li>
+        </ul>
+    </nav>
 
     <footer>
         <div>NatAnimo | Animelerin sade, hızlı ve modern bir hâli.</div>

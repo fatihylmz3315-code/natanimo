@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorilerim | NatAnimo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../modern.css">
+  <link rel="stylesheet" href="../site-enhancements.css">
+  <link rel="stylesheet" href="../mobile.css">
+</head>
+<body class="favorites-page">
+  <header>
+    <div class="page-top">
+      <div>
+        <p class="eyebrow">Favoriler</p>
+        <h1><em>Favorilerim</em></h1>
+        <p class="hero-note">Kaydettiğin içerikler burada.</p>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="anime_list.html">Anime Listesi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="content-grid favorites-grid" id="favorites-grid" aria-label="Favoriler"></section>
+    <section class="card favorites-empty" id="favorites-empty" hidden>
+      <h2>Henüz favorin yok.</h2>
+      <p>Beğendiğin içerikler kalp simgesine bastığında burada görünür.</p>
+      <a class="natanimo-favorites-browse" href="anime_list.html">Anime listesine göz at</a>
+    </section>
+  </main>
+
+  <footer>
+    <div>NatAnimo</div>
+    <small>Fatih tarafından hazırlanmıştır.</small>
+  </footer>
+
+  <script src="favorites.js"></script>
+  <script src="../site-enhancements.js"></script>
+</body>
+</html>
